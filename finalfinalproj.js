@@ -70,59 +70,59 @@ let winFont;
 function preload() {
   //windowsPixel = loadFont('W95F.ttf');
   //byte assets
-  byteidle = loadImage('/assets/byte/ingame/bytesprite_idle.png');
-  byteup = loadImage('/assets/byte/ingame/bytesprite_up.png');
-  bytedown = loadImage('/assets/byte/ingame/bytesprite_down.png');
-  byteright = loadImage('/assets/byte/ingame/bytesprite_right.png');
-  byteleft = loadImage('/assets/byte/ingame/bytesprite_left.png');
+  byteidle = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/bytesprite_idle.png');
+  byteup = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/bytesprite_up.png');
+  bytedown = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/bytesprite_down.png');
+  byteright = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/bytesprite_right.png');
+  byteleft = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/bytesprite_left.png');
 
-  tetobyteidle = loadImage('/assets/byte/ingame/palletes/0401/bytesprite_idle.png');
-  tetobyteup = loadImage('/assets/byte/ingame/palletes/0401/bytesprite_up.png');
-  tetobytedown = loadImage('/assets/byte/ingame/palletes/0401/bytesprite_down.png');
-  tetobyteright = loadImage('/assets/byte/ingame/palletes/0401/bytesprite_right.png');
-  tetobyteleft = loadImage('/assets/byte/ingame/palletes/0401/bytesprite_left.png');
+  tetobyteidle = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/0401/bytesprite_idle.png');
+  tetobyteup = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/0401/bytesprite_up.png');
+  tetobytedown = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/0401/bytesprite_down.png');
+  tetobyteright = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/0401/bytesprite_right.png');
+  tetobyteleft = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/0401/bytesprite_left.png');
 
-  megabyteidle = loadImage('/assets/byte/ingame/palletes/21XX/bytesprite_idle.png');
-  megabyteup = loadImage('/assets/byte/ingame/palletes/21XX/bytesprite_up.png');
-  megabytedown = loadImage('/assets/byte/ingame/palletes/21XX/bytesprite_down.png');
-  megabyteright = loadImage('/assets/byte/ingame/palletes/21XX/bytesprite_right.png');
-  megabyteleft = loadImage('/assets/byte/ingame/palletes/21XX/bytesprite_left.png');
+  megabyteidle = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/21XX/bytesprite_idle.png');
+  megabyteup = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/21XX/bytesprite_up.png');
+  megabytedown = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/21XX/bytesprite_down.png');
+  megabyteright = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/21XX/bytesprite_right.png');
+  megabyteleft = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/21XX/bytesprite_left.png');
 
-  ironbyteidle = loadImage('/assets/byte/ingame/palletes/XIII/bytesprite_idle.png');
-  ironbyteup = loadImage('/assets/byte/ingame/palletes/XIII/bytesprite_up.png');
-  ironbytedown = loadImage('/assets/byte/ingame/palletes/XIII/bytesprite_down.png');
-  ironbyteright = loadImage('/assets/byte/ingame/palletes/XIII/bytesprite_right.png');
-  ironbyteleft = loadImage('/assets/byte/ingame/palletes/XIII/bytesprite_left.png');
+  ironbyteidle = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/XIII/bytesprite_idle.png');
+  ironbyteup = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/XIII/bytesprite_up.png');
+  ironbytedown = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/XIII/bytesprite_down.png');
+  ironbyteright = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/XIII/bytesprite_right.png');
+  ironbyteleft = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/byte/ingame/palletes/XIII/bytesprite_left.png');
 
   //virus assets
-  antivirus = loadImage('/assets/antivirus/ingame/antivirus.png');
-  antivirusred = loadImage('/assets/antivirus/ingame/antivirus_red.png');
-  antivirusblue = loadImage('/assets/antivirus/ingame/antivirus_blue.png');
+  antivirus = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/antivirus/ingame/antivirus.png');
+  antivirusred = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/antivirus/ingame/antivirus_red.png');
+  antivirusblue = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/antivirus/ingame/antivirus_blue.png');
 
   //bkgnd
-  startbkgnd = loadImage('/assets/bkgnd/startbkgnd.png');
-  lvl1bkgnd = loadImage('/assets/bkgnd/lvl1bkgnd.png');
-  lvl2bkgnd = loadImage('/assets/bkgnd/lvl2bkgnd.png');
-  lvl3bkgnd = loadImage('/assets/bkgnd/lvl3bkgnd.png');
-  gameoverbkgnd = loadImage('/assets/bkgnd/gameover.png');
-  pausebkgnd = loadImage('/assets/bkgnd/pause.png');
-  winbkgnd = loadImage('/assets/bkgnd/win.png');
+  startbkgnd = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/bkgnd/startbkgnd.png');
+  lvl1bkgnd = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/bkgnd/lvl1bkgnd.png');
+  lvl2bkgnd = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/bkgnd/lvl2bkgnd.png');
+  lvl3bkgnd = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/bkgnd/lvl3bkgnd.png');
+  gameoverbkgnd = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/bkgnd/gameover.png');
+  pausebkgnd = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/bkgnd/pause.png');
+  winbkgnd = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/bkgnd/win.png');
 
 
   //cutscene
-  cutscene1 = loadImage('/assets/cutscene/cutscene1.png');
-  cutscene2 = loadImage('/assets/cutscene/cutscene2.png');
-  cutscene3 = loadImage('/assets/cutscene/cutscene3.png');
-  cutscene4 = loadImage('/assets/cutscene/cutscene4.png');
+  cutscene1 = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/cutscene/cutscene1.png');
+  cutscene2 = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/cutscene/cutscene2.png');
+  cutscene3 = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/cutscene/cutscene3.png');
+  cutscene4 = loadImage('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/cutscene/cutscene4.png');
 
   soundFormats('mp3');
-  dmg = loadSound('/assets/sounds/hit.mp3');
-  block = loadSound('/assets/sounds/block.mp3');
-  teto = loadSound('/assets/sounds/teto_htmlove.mp3');
+  dmg = loadSound('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/sounds/hit.mp3');
+  block = loadSound('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/sounds/block.mp3');
+  teto = loadSound('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/sounds/teto_htmlove.mp3');
 
-  ironselect = loadSound('/assets/sounds/ironselect.wav');
-  mmxselect = loadSound('/assets/sounds/mmxselect.wav');
-  tetoselect = loadSound('/assets/sounds/tetoselect.mp3');
+  ironselect = loadSound('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/sounds/ironselect.wav');
+  mmxselect = loadSound('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/sounds/mmxselect.wav');
+  tetoselect = loadSound('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/sounds/tetoselect.mp3');
 
   ironselect.setVolume(0.5);
   mmxselect.setVolume(0.5);
@@ -131,7 +131,7 @@ function preload() {
   dmg.setVolume(0.3);
   teto.setVolume(0.1);
 
-  winFont = loadFont('/assets/W95F.ttf')
+  winFont = loadFont('https://lakewoahsart.github.io/windowdefendergame.github.io/assets/W95F.ttf')
 
 }
 
